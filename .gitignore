@@ -1,0 +1,8 @@
+# 本地签名密钥与临时产物，不纳入版本管理
+*.keystore
+*.jks
+*.log
+
+# 系统杂项
+.DS_Store
+Thumbs.db
